@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587436406104",
+    "project_id": "permed-85ebd",
+    "storage_bucket": "permed-85ebd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587436406104:android:ba608752300c8078e5612d",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgsPRlmobyYi2_5dVOCwwCMeqgeNRtekk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
